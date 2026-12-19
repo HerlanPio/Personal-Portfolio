@@ -2,7 +2,7 @@
 
 A responsive, recruiter-focused developer portfolio built with React and Vite.
 
-**Live site:** https://herlan-portfolio.netlify.app/
+**Live site:** 
 
 ## Overview
 

@@ -2,7 +2,7 @@
 
 A responsive, recruiter-focused developer portfolio built with React and Vite.
 
-**Live site:** 
+**Live site:** https://personfolio.netlify.app/
 
 ## Overview
 

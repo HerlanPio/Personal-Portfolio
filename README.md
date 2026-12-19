@@ -1,4 +1,4 @@
-# Herlan Pio - Developer Portfolio
+# Personal Portfolio
 
 A responsive, recruiter-focused developer portfolio built with React and Vite.
 
